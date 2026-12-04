@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# EPOP license: the documents must not be redistributed.
+data/EPOP_documents/
+
+# Weights are rebuilt by scripts/run_all.ps1 and are too large for git.
+models/

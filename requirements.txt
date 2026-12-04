@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+lightgbm
+torch
+transformers>=5
+sentencepiece
+protobuf>=7.36
+python-pptx
